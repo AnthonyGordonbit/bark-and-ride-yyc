@@ -5,7 +5,7 @@ const Services = () => {
   const services = [
     {
       title: "Park Play",
-      description: "$35 per ride - Safe, comfortable 2-hour park adventures",
+      description: "$35 per ride - Safe, comfortable 1-hour park adventures",
       features: ["House pickup service", "Experienced drivers", "1-hour park visits", "$35 flat rate"],
       icon: Car
     },

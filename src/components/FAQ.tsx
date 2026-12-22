@@ -24,7 +24,7 @@ const FAQ = () => {
     },
     {
       question: "How long is each outing?",
-      answer: "Our standard Bark & Ride adventures last about 120 minutes—60 minutes at the park, including pick-up/drop-off time. Perfect for getting the zoomies out."
+      answer: "Our standard Bark & Ride adventures last about 60 minutes, including pick-up/drop-off time. Perfect for getting the zoomies out."
     },
     {
       question: "How much does it cost?",
